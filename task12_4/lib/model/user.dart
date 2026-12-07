@@ -1,8 +1,8 @@
 class User {
-  int id;
-  String name;
-  String? email;
-  String? phone;
+  final int id;
+  final String name;
+  final String? email;
+  final String? phone;
 
   User({
     required this.id,
@@ -13,10 +13,10 @@ class User {
 
   factory User.fromJson(Map<String, dynamic> json) {
     return User(
-      id: json['id'],
-      name: json['name'],
-      email: json['email'] ?? '',
-      phone: json['phone'] ?? '',
+      id: (json['id'] as num).toInt(),
+      name: json['name'] as String? ?? '',
+      email: json['email'] as String?,
+      phone: json['phone'] as String?,
     );
   }
 }

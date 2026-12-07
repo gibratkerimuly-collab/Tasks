@@ -1,0 +1,26 @@
+
+name: task15_2
+description: "Flutter task 15.2"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  equatable: ^2.0.5
+  flutter_bloc: ^9.1.1
+  freezed_annotation: ^2.4.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  freezed: ^2.5.2
+  build_runner: ^2.4.9
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true

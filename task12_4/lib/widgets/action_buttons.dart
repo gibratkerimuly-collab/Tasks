@@ -17,9 +17,9 @@ class ActionButtons extends StatelessWidget {
             userBloc.add(UserLoadEvent());
           },
           style: ElevatedButton.styleFrom(
-            backgroundColor: Colors.green
+            backgroundColor: Colors.green,
             ),
-          child: Text('Load'),
+          child: const Text('Load'),
         ),
         const SizedBox(width: 8.0),
         ElevatedButton(

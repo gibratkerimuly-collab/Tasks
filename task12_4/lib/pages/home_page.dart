@@ -20,9 +20,9 @@ class HomePage extends StatelessWidget {
             centerTitle: true,
           ),
           backgroundColor: Colors.white,
-          body: Column(
+          body: const Column(
             crossAxisAlignment: CrossAxisAlignment.center,
-            children: const [
+            children: [
               ActionButtons(),
               Expanded(child: UserList()),
             ],
