@@ -4,7 +4,7 @@ import 'models/location.dart';
 import 'models/user.dart';
 
 void main() {
-  User userA = User(
+  User userA = const User(
     name: 'User A',
     age: 30,
     locations: [Location(zipcode: '59601')],

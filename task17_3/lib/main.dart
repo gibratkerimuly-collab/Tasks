@@ -14,6 +14,7 @@ class CalculatorApp extends StatelessWidget {
   Widget build(BuildContext context) {
     final calculator = Calculator();
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       home: Scaffold(
         appBar: AppBar(
           title: const Text('Calculator'),

@@ -28,7 +28,22 @@ class MyApp extends StatelessWidget {
         //
         // This works for code too, not just values: Most code changes can be
         // tested with just a hot reload.
-        colorScheme:ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF397B78),
+          surface: const Color(0xFFF5F7F6),
+        ),
+        scaffoldBackgroundColor: const Color(0xFFF5F7F6),
+        appBarTheme: const AppBarTheme(
+          backgroundColor: Color(0xFFF5F7F6),
+          foregroundColor: Color(0xFF243432),
+          elevation: 0,
+          centerTitle: true,
+        ),
+        floatingActionButtonTheme: const FloatingActionButtonThemeData(
+          backgroundColor: Color(0xFF397B78),
+          foregroundColor: Colors.white,
+          elevation: 2,
+        ),
       ),
       home: const MyHomePage(title: 'Flutter Demo Home Page'),
     );
@@ -104,10 +119,16 @@ class _MyHomePageState extends State<MyHomePage> {
           // wireframe for each widget.
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            const Text('You have pushed the button this many times:'),
+            const Text(
+              'You have pushed the button this many times:',
+              style: TextStyle(color: Color(0xFF687875), fontSize: 16),
+            ),
             Text(
               '$_counter',
-              style: Theme.of(context).textTheme.headlineMedium,
+              style: Theme.of(context).textTheme.displayMedium?.copyWith(
+                    color: const Color(0xFF243432),
+                    fontWeight: FontWeight.w600,
+                  ),
             ),
           ],
         ),

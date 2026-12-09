@@ -1,0 +1,5 @@
+package com.example.task13_1_19
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity: FlutterActivity()

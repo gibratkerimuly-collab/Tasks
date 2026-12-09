@@ -16,6 +16,7 @@ class MyApp extends StatelessWidget {
     return BlocProvider(
       create: (context) => CounterBloc()..add(const CounterEvent.start()),
       child: MaterialApp(
+        
         title: 'Flutter Codegen',
         theme: ThemeData(primarySwatch: Colors.blue),
         home: const CounterPage(),
